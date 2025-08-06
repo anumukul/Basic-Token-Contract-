@@ -1,0 +1,15 @@
+# Environment variables (CONTAINS PRIVATE KEYS!)
+.env
+.env.local
+
+# Dependencies
+node_modules/
+
+# Hardhat build files
+cache/
+artifacts/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
